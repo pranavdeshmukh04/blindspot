@@ -1,6 +1,6 @@
 ---
-name: blindspot
-description: Review a PR or branch with three agents and a judge. A blind planner writes the smallest plan for the requirement without seeing the diff; a bug reviewer and a bloat reviewer read the diff. Shows what the change missed, what it added beyond the requirement, which bugs to fix first, and how much shorter it could be. Use when the user runs /blindspot, or asks for a blind review, a second opinion on a PR, or whether a PR matches its ticket.
+name: review
+description: Review a PR or branch with three agents and a judge. A blind planner writes the smallest plan for the requirement without seeing the diff; a bug reviewer and a bloat reviewer read the diff. Shows what the change missed, what it added beyond the requirement, which bugs to fix first, and how much shorter it could be. Use when the user runs /blindspot:review, or asks for a blind review, a second opinion on a PR, or whether a PR matches its ticket.
 argument-hint: "[PR number] [--req <text | file | issue URL>]"
 ---
 
@@ -165,7 +165,8 @@ Code that does the wrong thing when it runs:
 Read enough of the surrounding code to be sure. A finding you cannot tie to a
 line and a concrete failing input is not a finding.
 
-Line numbers must be those of the file after the change. Take them from
+Every line number you write, in a heading or in a sentence, must be that of
+the file after the change. Take them from
 `git show {HEAD_SHA}:<path> | cat -n` or `git grep -n`, never by counting
 lines in the diff.
 
@@ -188,7 +189,8 @@ lower one.
 Return exactly these sections.
 
 ### Findings
-One block per finding, most severe first:
+One block per finding, most severe first. One problem per block: two bugs on
+the same line are two blocks.
 
 <Critical | Important | Minor>  <path>:<line>
 What: what goes wrong, in one sentence.
@@ -248,7 +250,8 @@ Do not report a line you would only rewrite to taste. Every finding must
 remove lines: a finding that saves nothing is not a finding. Do not rewrite
 code to fix a bug, and do not report a wrong value as unnecessary code.
 
-Line numbers must be those of the file after the change. Take them from
+Every line number you write, in a heading or in a sentence, must be that of
+the file after the change. Take them from
 `git show {HEAD_SHA}:<path> | cat -n` or `git grep -n`, never by counting
 lines in the diff.
 

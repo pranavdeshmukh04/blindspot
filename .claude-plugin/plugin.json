@@ -1,7 +1,7 @@
 {
   "name": "blindspot",
-  "version": "0.1.0",
-  "description": "PR review with a blind planner: one agent writes the smallest plan for the requirement without seeing the diff, then a judge compares it with the real change.",
+  "version": "0.2.0",
+  "description": "PR review with three agents and a judge: a blind planner that never sees the diff, a bug reviewer, and a bloat reviewer.",
   "author": {
     "name": "pranavdeshmukh04",
     "url": "https://github.com/pranavdeshmukh04"

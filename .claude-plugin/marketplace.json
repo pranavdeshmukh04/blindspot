@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "blindspot",
-      "description": "PR review with a blind planner and a judge. Shows what the change missed and what it added beyond the requirement.",
+      "description": "PR review with a blind planner, a bug reviewer, a bloat reviewer and a judge. Shows what the change missed, what it added beyond the requirement, and what to fix first.",
       "source": "./",
       "category": "development"
     }
