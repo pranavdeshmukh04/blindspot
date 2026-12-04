@@ -19,10 +19,10 @@ Most AI reviewers read your diff first, so they accept your approach and comment
 ## Use
 
 ```
-/blindspot:blindspot                     review the current branch
-/blindspot:blindspot 42                  review pull request 42
-/blindspot:blindspot --req "add rate limiting to the orders API"
-/blindspot:blindspot --req docs/ticket.md
+/blindspot:review                     review the current branch
+/blindspot:review 42                  review pull request 42
+/blindspot:review --req "add rate limiting to the orders API"
+/blindspot:review --req docs/ticket.md
 ```
 
 The requirement is taken from `--req`, a linked issue, a ticket, or the PR description, in that order. If none is found, Blindspot asks you for one sentence.
@@ -89,7 +89,7 @@ One run starts three agents. On a small change (one file, about 150 lines) a run
 
 ```
 .claude-plugin/     plugin manifest and marketplace file
-skills/blindspot/   the skill
+skills/review/      the skill
 ```
 
 ## Status
