@@ -94,7 +94,7 @@ skills/blindspot/   the skill
 
 ## Status
 
-Early version. Planned: ranking bugs by whether a test covers the line.
+Early version.
 
 ## License
 
