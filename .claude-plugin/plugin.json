@@ -1,7 +1,7 @@
 {
   "name": "blindspot",
-  "version": "0.2.0",
-  "description": "PR review with three agents and a judge: a blind planner that never sees the diff, a bug reviewer, and a bloat reviewer.",
+  "version": "0.3.0",
+  "description": "PR review with a blind planner that never sees the diff, a diff reviewer for bugs and unnecessary code, and a judge.",
   "author": {
     "name": "pranavdeshmukh04",
     "url": "https://github.com/pranavdeshmukh04"
